@@ -1,0 +1,18 @@
+{
+ "duration_s": 67.809,
+ "flash": [113, 117],
+ "fps": 30,
+ "note": "Boundaries timed to voice/sentences.json sentence starts. Shot 1 hook ghost ship alone in pack ice (golden), 2 setting sailing Arctic coast + trading post, 3 trapped + crew walks over ice to Barrow, 4 free/grabbed/plane/15 men at hut, 5 blizzard whiteout then gone (golden), 6 luckily/unluckily/found south/furs removed, 7 merry-go-round bathtub analogy (golden), 8 decades sightings dogsled + ladder climb, 9 1969 Inuit travellers then nobody, 10 callback alone drifting at sunset (golden). No captions.",
+ "shots": [
+  {"id": 1, "a": 0, "b": 113},
+  {"id": 2, "a": 113, "b": 288},
+  {"id": 3, "a": 288, "b": 493},
+  {"id": 4, "a": 493, "b": 751},
+  {"id": 5, "a": 751, "b": 906},
+  {"id": 6, "a": 906, "b": 1228},
+  {"id": 7, "a": 1228, "b": 1498},
+  {"id": 8, "a": 1498, "b": 1696},
+  {"id": 9, "a": 1696, "b": 1876},
+  {"id": 10, "a": 1876, "b": 2034}
+ ]
+}

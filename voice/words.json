@@ -1,0 +1,1177 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.086
+ },
+ {
+  "word": "cargo",
+  "start": 0.126,
+  "end": 0.384
+ },
+ {
+  "word": "ship",
+  "start": 0.424,
+  "end": 0.64
+ },
+ {
+  "word": "sailed",
+  "start": 0.68,
+  "end": 0.981
+ },
+ {
+  "word": "the",
+  "start": 1.021,
+  "end": 1.193
+ },
+ {
+  "word": "Arctic",
+  "start": 1.233,
+  "end": 1.534
+ },
+ {
+  "word": "for",
+  "start": 1.574,
+  "end": 1.747
+ },
+ {
+  "word": "thirty-eight",
+  "start": 1.787,
+  "end": 2.346
+ },
+ {
+  "word": "years",
+  "start": 2.386,
+  "end": 2.645
+ },
+ {
+  "word": "with",
+  "start": 2.685,
+  "end": 2.9
+ },
+ {
+  "word": "nobody",
+  "start": 2.94,
+  "end": 3.241
+ },
+ {
+  "word": "on",
+  "start": 3.281,
+  "end": 3.41
+ },
+ {
+  "word": "board.",
+  "start": 3.45,
+  "end": 3.752
+ },
+ {
+  "word": "This",
+  "start": 3.752,
+  "end": 3.962
+ },
+ {
+  "word": "was",
+  "start": 4.002,
+  "end": 4.17
+ },
+ {
+  "word": "the",
+  "start": 4.21,
+  "end": 4.379
+ },
+ {
+  "word": "Baychimo,",
+  "start": 4.419,
+  "end": 4.84
+ },
+ {
+  "word": "a",
+  "start": 4.88,
+  "end": 4.964
+ },
+ {
+  "word": "Hudson's",
+  "start": 5.004,
+  "end": 5.383
+ },
+ {
+  "word": "Bay",
+  "start": 5.423,
+  "end": 5.592
+ },
+ {
+  "word": "Company",
+  "start": 5.632,
+  "end": 5.968
+ },
+ {
+  "word": "steamer",
+  "start": 6.008,
+  "end": 6.345
+ },
+ {
+  "word": "carrying",
+  "start": 6.385,
+  "end": 6.764
+ },
+ {
+  "word": "supplies",
+  "start": 6.804,
+  "end": 7.183
+ },
+ {
+  "word": "north",
+  "start": 7.223,
+  "end": 7.476
+ },
+ {
+  "word": "and",
+  "start": 7.516,
+  "end": 7.684
+ },
+ {
+  "word": "furs",
+  "start": 7.724,
+  "end": 7.935
+ },
+ {
+  "word": "south",
+  "start": 7.975,
+  "end": 8.227
+ },
+ {
+  "word": "along",
+  "start": 8.267,
+  "end": 8.52
+ },
+ {
+  "word": "Canada's",
+  "start": 8.56,
+  "end": 8.939
+ },
+ {
+  "word": "Arctic",
+  "start": 8.979,
+  "end": 9.274
+ },
+ {
+  "word": "coast.",
+  "start": 9.314,
+  "end": 9.608
+ },
+ {
+  "word": "In",
+  "start": 9.608,
+  "end": 9.764
+ },
+ {
+  "word": "October",
+  "start": 9.804,
+  "end": 10.221
+ },
+ {
+  "word": "1931,",
+  "start": 10.261,
+  "end": 10.573
+ },
+ {
+  "word": "loaded",
+  "start": 10.613,
+  "end": 10.978
+ },
+ {
+  "word": "with",
+  "start": 11.018,
+  "end": 11.278
+ },
+ {
+  "word": "furs",
+  "start": 11.318,
+  "end": 11.578
+ },
+ {
+  "word": "near",
+  "start": 11.618,
+  "end": 11.878
+ },
+ {
+  "word": "Barrow,",
+  "start": 11.918,
+  "end": 12.335
+ },
+ {
+  "word": "Alaska,",
+  "start": 12.375,
+  "end": 12.791
+ },
+ {
+  "word": "pack",
+  "start": 12.831,
+  "end": 13.092
+ },
+ {
+  "word": "ice",
+  "start": 13.132,
+  "end": 13.34
+ },
+ {
+  "word": "trapped",
+  "start": 13.38,
+  "end": 13.796
+ },
+ {
+  "word": "her.",
+  "start": 13.836,
+  "end": 14.097
+ },
+ {
+  "word": "The",
+  "start": 14.097,
+  "end": 14.242
+ },
+ {
+  "word": "crew",
+  "start": 14.282,
+  "end": 14.464
+ },
+ {
+  "word": "walked",
+  "start": 14.504,
+  "end": 14.759
+ },
+ {
+  "word": "half",
+  "start": 14.799,
+  "end": 14.982
+ },
+ {
+  "word": "a",
+  "start": 15.022,
+  "end": 15.094
+ },
+ {
+  "word": "mile",
+  "start": 15.134,
+  "end": 15.317
+ },
+ {
+  "word": "over",
+  "start": 15.357,
+  "end": 15.539
+ },
+ {
+  "word": "the",
+  "start": 15.579,
+  "end": 15.724
+ },
+ {
+  "word": "ice",
+  "start": 15.764,
+  "end": 15.91
+ },
+ {
+  "word": "to",
+  "start": 15.95,
+  "end": 16.059
+ },
+ {
+  "word": "shelter.",
+  "start": 16.099,
+  "end": 16.427
+ },
+ {
+  "word": "Two",
+  "start": 16.427,
+  "end": 16.585
+ },
+ {
+  "word": "days",
+  "start": 16.625,
+  "end": 16.822
+ },
+ {
+  "word": "later,",
+  "start": 16.862,
+  "end": 17.138
+ },
+ {
+  "word": "they",
+  "start": 17.178,
+  "end": 17.375
+ },
+ {
+  "word": "returned",
+  "start": 17.415,
+  "end": 17.77
+ },
+ {
+  "word": "and",
+  "start": 17.81,
+  "end": 17.967
+ },
+ {
+  "word": "found",
+  "start": 18.007,
+  "end": 18.244
+ },
+ {
+  "word": "she",
+  "start": 18.284,
+  "end": 18.441
+ },
+ {
+  "word": "had",
+  "start": 18.481,
+  "end": 18.639
+ },
+ {
+  "word": "broken",
+  "start": 18.679,
+  "end": 18.955
+ },
+ {
+  "word": "free.",
+  "start": 18.995,
+  "end": 19.231
+ },
+ {
+  "word": "Then",
+  "start": 19.231,
+  "end": 19.482
+ },
+ {
+  "word": "the",
+  "start": 19.522,
+  "end": 19.723
+ },
+ {
+  "word": "ice",
+  "start": 19.763,
+  "end": 19.963
+ },
+ {
+  "word": "grabbed",
+  "start": 20.003,
+  "end": 20.404
+ },
+ {
+  "word": "her",
+  "start": 20.444,
+  "end": 20.645
+ },
+ {
+  "word": "again.",
+  "start": 20.685,
+  "end": 21.036
+ },
+ {
+  "word": "An",
+  "start": 21.036,
+  "end": 21.14
+ },
+ {
+  "word": "aircraft",
+  "start": 21.18,
+  "end": 21.495
+ },
+ {
+  "word": "took",
+  "start": 21.535,
+  "end": 21.71
+ },
+ {
+  "word": "twenty-two",
+  "start": 21.75,
+  "end": 22.134
+ },
+ {
+  "word": "men",
+  "start": 22.174,
+  "end": 22.314
+ },
+ {
+  "word": "away,",
+  "start": 22.354,
+  "end": 22.563
+ },
+ {
+  "word": "while",
+  "start": 22.603,
+  "end": 22.813
+ },
+ {
+  "word": "fifteen",
+  "start": 22.853,
+  "end": 23.132
+ },
+ {
+  "word": "stayed",
+  "start": 23.172,
+  "end": 23.417
+ },
+ {
+  "word": "in",
+  "start": 23.457,
+  "end": 23.561
+ },
+ {
+  "word": "a",
+  "start": 23.601,
+  "end": 23.671
+ },
+ {
+  "word": "wooden",
+  "start": 23.711,
+  "end": 23.956
+ },
+ {
+  "word": "hut,",
+  "start": 23.996,
+  "end": 24.171
+ },
+ {
+  "word": "watching",
+  "start": 24.211,
+  "end": 24.525
+ },
+ {
+  "word": "their",
+  "start": 24.565,
+  "end": 24.774
+ },
+ {
+  "word": "ship.",
+  "start": 24.814,
+  "end": 25.024
+ },
+ {
+  "word": "On",
+  "start": 25.024,
+  "end": 25.149
+ },
+ {
+  "word": "November",
+  "start": 25.189,
+  "end": 25.564
+ },
+ {
+  "word": "twenty-fourth,",
+  "start": 25.604,
+  "end": 26.229
+ },
+ {
+  "word": "a",
+  "start": 26.269,
+  "end": 26.352
+ },
+ {
+  "word": "blizzard",
+  "start": 26.392,
+  "end": 26.767
+ },
+ {
+  "word": "buried",
+  "start": 26.807,
+  "end": 27.098
+ },
+ {
+  "word": "the",
+  "start": 27.138,
+  "end": 27.305
+ },
+ {
+  "word": "world",
+  "start": 27.345,
+  "end": 27.595
+ },
+ {
+  "word": "in",
+  "start": 27.635,
+  "end": 27.76
+ },
+ {
+  "word": "white.",
+  "start": 27.8,
+  "end": 28.091
+ },
+ {
+  "word": "When",
+  "start": 28.091,
+  "end": 28.323
+ },
+ {
+  "word": "it",
+  "start": 28.363,
+  "end": 28.502
+ },
+ {
+  "word": "cleared,",
+  "start": 28.542,
+  "end": 28.959
+ },
+ {
+  "word": "the",
+  "start": 28.999,
+  "end": 29.185
+ },
+ {
+  "word": "Baychimo",
+  "start": 29.225,
+  "end": 29.642
+ },
+ {
+  "word": "was",
+  "start": 29.682,
+  "end": 29.867
+ },
+ {
+  "word": "gone.",
+  "start": 29.907,
+  "end": 30.185
+ },
+ {
+  "word": "Luckily,",
+  "start": 30.185,
+  "end": 30.718
+ },
+ {
+  "word": "every",
+  "start": 30.758,
+  "end": 31.113
+ },
+ {
+  "word": "man",
+  "start": 31.153,
+  "end": 31.39
+ },
+ {
+  "word": "was",
+  "start": 31.43,
+  "end": 31.667
+ },
+ {
+  "word": "alive.",
+  "start": 31.707,
+  "end": 32.121
+ },
+ {
+  "word": "Unluckily,",
+  "start": 32.121,
+  "end": 32.568
+ },
+ {
+  "word": "their",
+  "start": 32.608,
+  "end": 32.852
+ },
+ {
+  "word": "captain",
+  "start": 32.892,
+  "end": 33.217
+ },
+ {
+  "word": "was",
+  "start": 33.257,
+  "end": 33.42
+ },
+ {
+  "word": "wrong:",
+  "start": 33.46,
+  "end": 33.744
+ },
+ {
+  "word": "she",
+  "start": 33.784,
+  "end": 33.947
+ },
+ {
+  "word": "had",
+  "start": 33.987,
+  "end": 34.149
+ },
+ {
+  "word": "not",
+  "start": 34.189,
+  "end": 34.352
+ },
+ {
+  "word": "sunk.",
+  "start": 34.392,
+  "end": 34.636
+ },
+ {
+  "word": "Days",
+  "start": 34.636,
+  "end": 34.828
+ },
+ {
+  "word": "later,",
+  "start": 34.868,
+  "end": 35.138
+ },
+ {
+  "word": "she",
+  "start": 35.178,
+  "end": 35.332
+ },
+ {
+  "word": "was",
+  "start": 35.372,
+  "end": 35.526
+ },
+ {
+  "word": "found",
+  "start": 35.566,
+  "end": 35.796
+ },
+ {
+  "word": "forty-five",
+  "start": 35.836,
+  "end": 36.26
+ },
+ {
+  "word": "miles",
+  "start": 36.3,
+  "end": 36.531
+ },
+ {
+  "word": "south,",
+  "start": 36.571,
+  "end": 36.84
+ },
+ {
+  "word": "still",
+  "start": 36.88,
+  "end": 37.111
+ },
+ {
+  "word": "packed",
+  "start": 37.151,
+  "end": 37.421
+ },
+ {
+  "word": "in",
+  "start": 37.461,
+  "end": 37.576
+ },
+ {
+  "word": "ice.",
+  "start": 37.616,
+  "end": 37.808
+ },
+ {
+  "word": "The",
+  "start": 37.808,
+  "end": 37.973
+ },
+ {
+  "word": "men",
+  "start": 38.013,
+  "end": 38.178
+ },
+ {
+  "word": "removed",
+  "start": 38.218,
+  "end": 38.548
+ },
+ {
+  "word": "the",
+  "start": 38.588,
+  "end": 38.753
+ },
+ {
+  "word": "most",
+  "start": 38.793,
+  "end": 38.999
+ },
+ {
+  "word": "valuable",
+  "start": 39.039,
+  "end": 39.41
+ },
+ {
+  "word": "furs",
+  "start": 39.45,
+  "end": 39.656
+ },
+ {
+  "word": "and",
+  "start": 39.696,
+  "end": 39.861
+ },
+ {
+  "word": "finally",
+  "start": 39.901,
+  "end": 40.23
+ },
+ {
+  "word": "abandoned",
+  "start": 40.27,
+  "end": 40.682
+ },
+ {
+  "word": "her.",
+  "start": 40.722,
+  "end": 40.928
+ },
+ {
+  "word": "Why",
+  "start": 40.928,
+  "end": 41.114
+ },
+ {
+  "word": "didn't",
+  "start": 41.154,
+  "end": 41.479
+ },
+ {
+  "word": "the",
+  "start": 41.519,
+  "end": 41.705
+ },
+ {
+  "word": "ice",
+  "start": 41.745,
+  "end": 41.931
+ },
+ {
+  "word": "crush",
+  "start": 41.971,
+  "end": 42.25
+ },
+ {
+  "word": "her?",
+  "start": 42.29,
+  "end": 42.522
+ },
+ {
+  "word": "Her",
+  "start": 42.522,
+  "end": 42.678
+ },
+ {
+  "word": "steel",
+  "start": 42.718,
+  "end": 42.953
+ },
+ {
+  "word": "hull",
+  "start": 42.993,
+  "end": 43.188
+ },
+ {
+  "word": "was",
+  "start": 43.228,
+  "end": 43.385
+ },
+ {
+  "word": "strong,",
+  "start": 43.425,
+  "end": 43.737
+ },
+ {
+  "word": "and",
+  "start": 43.777,
+  "end": 43.933
+ },
+ {
+  "word": "the",
+  "start": 43.973,
+  "end": 44.13
+ },
+ {
+  "word": "pack",
+  "start": 44.17,
+  "end": 44.365
+ },
+ {
+  "word": "ice",
+  "start": 44.405,
+  "end": 44.561
+ },
+ {
+  "word": "became",
+  "start": 44.601,
+  "end": 44.875
+ },
+ {
+  "word": "a",
+  "start": 44.915,
+  "end": 44.993
+ },
+ {
+  "word": "slow",
+  "start": 45.033,
+  "end": 45.228
+ },
+ {
+  "word": "merry-go-round,",
+  "start": 45.268,
+  "end": 45.893
+ },
+ {
+  "word": "carrying",
+  "start": 45.933,
+  "end": 46.285
+ },
+ {
+  "word": "her",
+  "start": 46.325,
+  "end": 46.481
+ },
+ {
+  "word": "with",
+  "start": 46.521,
+  "end": 46.717
+ },
+ {
+  "word": "Arctic",
+  "start": 46.757,
+  "end": 47.03
+ },
+ {
+  "word": "winds",
+  "start": 47.07,
+  "end": 47.304
+ },
+ {
+  "word": "and",
+  "start": 47.344,
+  "end": 47.501
+ },
+ {
+  "word": "currents,",
+  "start": 47.541,
+  "end": 47.931
+ },
+ {
+  "word": "like",
+  "start": 47.971,
+  "end": 48.167
+ },
+ {
+  "word": "a",
+  "start": 48.207,
+  "end": 48.285
+ },
+ {
+  "word": "toy",
+  "start": 48.325,
+  "end": 48.481
+ },
+ {
+  "word": "boat",
+  "start": 48.521,
+  "end": 48.717
+ },
+ {
+  "word": "circling",
+  "start": 48.757,
+  "end": 49.108
+ },
+ {
+  "word": "a",
+  "start": 49.148,
+  "end": 49.226
+ },
+ {
+  "word": "frozen",
+  "start": 49.266,
+  "end": 49.54
+ },
+ {
+  "word": "bathtub.",
+  "start": 49.58,
+  "end": 49.931
+ },
+ {
+  "word": "For",
+  "start": 49.931,
+  "end": 50.101
+ },
+ {
+  "word": "decades,",
+  "start": 50.141,
+  "end": 50.524
+ },
+ {
+  "word": "hunters,",
+  "start": 50.564,
+  "end": 50.947
+ },
+ {
+  "word": "prospectors",
+  "start": 50.987,
+  "end": 51.497
+ },
+ {
+  "word": "and",
+  "start": 51.537,
+  "end": 51.707
+ },
+ {
+  "word": "sailors",
+  "start": 51.747,
+  "end": 52.087
+ },
+ {
+  "word": "kept",
+  "start": 52.127,
+  "end": 52.34
+ },
+ {
+  "word": "finding",
+  "start": 52.38,
+  "end": 52.72
+ },
+ {
+  "word": "her.",
+  "start": 52.76,
+  "end": 52.972
+ },
+ {
+  "word": "Some",
+  "start": 52.972,
+  "end": 53.176
+ },
+ {
+  "word": "even",
+  "start": 53.216,
+  "end": 53.419
+ },
+ {
+  "word": "climbed",
+  "start": 53.459,
+  "end": 53.784
+ },
+ {
+  "word": "aboard,",
+  "start": 53.824,
+  "end": 54.149
+ },
+ {
+  "word": "but",
+  "start": 54.189,
+  "end": 54.351
+ },
+ {
+  "word": "storms",
+  "start": 54.391,
+  "end": 54.676
+ },
+ {
+  "word": "or",
+  "start": 54.716,
+  "end": 54.837
+ },
+ {
+  "word": "closing",
+  "start": 54.877,
+  "end": 55.202
+ },
+ {
+  "word": "ice",
+  "start": 55.242,
+  "end": 55.405
+ },
+ {
+  "word": "always",
+  "start": 55.445,
+  "end": 55.729
+ },
+ {
+  "word": "drove",
+  "start": 55.769,
+  "end": 56.013
+ },
+ {
+  "word": "them",
+  "start": 56.053,
+  "end": 56.256
+ },
+ {
+  "word": "away.",
+  "start": 56.296,
+  "end": 56.54
+ },
+ {
+  "word": "In",
+  "start": 56.54,
+  "end": 56.695
+ },
+ {
+  "word": "1969,",
+  "start": 56.735,
+  "end": 57.045
+ },
+ {
+  "word": "Inuit",
+  "start": 57.085,
+  "end": 57.395
+ },
+ {
+  "word": "travellers",
+  "start": 57.435,
+  "end": 58.004
+ },
+ {
+  "word": "saw",
+  "start": 58.044,
+  "end": 58.251
+ },
+ {
+  "word": "her",
+  "start": 58.291,
+  "end": 58.498
+ },
+ {
+  "word": "frozen",
+  "start": 58.538,
+  "end": 58.9
+ },
+ {
+  "word": "between",
+  "start": 58.94,
+  "end": 59.353
+ },
+ {
+  "word": "Point",
+  "start": 59.393,
+  "end": 59.703
+ },
+ {
+  "word": "Barrow",
+  "start": 59.743,
+  "end": 60.105
+ },
+ {
+  "word": "and",
+  "start": 60.145,
+  "end": 60.352
+ },
+ {
+  "word": "Icy",
+  "start": 60.392,
+  "end": 60.599
+ },
+ {
+  "word": "Cape.",
+  "start": 60.639,
+  "end": 60.949
+ },
+ {
+  "word": "Nobody",
+  "start": 60.949,
+  "end": 61.308
+ },
+ {
+  "word": "has",
+  "start": 61.348,
+  "end": 61.552
+ },
+ {
+  "word": "found",
+  "start": 61.592,
+  "end": 61.9
+ },
+ {
+  "word": "her",
+  "start": 61.94,
+  "end": 62.145
+ },
+ {
+  "word": "since.",
+  "start": 62.185,
+  "end": 62.543
+ },
+ {
+  "word": "The",
+  "start": 62.543,
+  "end": 62.748
+ },
+ {
+  "word": "Baychimo",
+  "start": 62.788,
+  "end": 63.248
+ },
+ {
+  "word": "needed",
+  "start": 63.288,
+  "end": 63.646
+ },
+ {
+  "word": "no",
+  "start": 63.686,
+  "end": 63.839
+ },
+ {
+  "word": "captain,",
+  "start": 63.879,
+  "end": 64.339
+ },
+ {
+  "word": "no",
+  "start": 64.379,
+  "end": 64.533
+ },
+ {
+  "word": "crew",
+  "start": 64.573,
+  "end": 64.829
+ },
+ {
+  "word": "and",
+  "start": 64.869,
+  "end": 65.073
+ },
+ {
+  "word": "no",
+  "start": 65.113,
+  "end": 65.267
+ },
+ {
+  "word": "engine.",
+  "start": 65.307,
+  "end": 65.716
+ },
+ {
+  "word": "The",
+  "start": 65.716,
+  "end": 65.881
+ },
+ {
+  "word": "Arctic",
+  "start": 65.921,
+  "end": 66.209
+ },
+ {
+  "word": "simply",
+  "start": 66.249,
+  "end": 66.538
+ },
+ {
+  "word": "refused",
+  "start": 66.578,
+  "end": 66.907
+ },
+ {
+  "word": "to",
+  "start": 66.947,
+  "end": 67.071
+ },
+ {
+  "word": "give",
+  "start": 67.111,
+  "end": 67.317
+ },
+ {
+  "word": "her",
+  "start": 67.357,
+  "end": 67.522
+ },
+ {
+  "word": "back.",
+  "start": 67.562,
+  "end": 67.809
+ }
+]

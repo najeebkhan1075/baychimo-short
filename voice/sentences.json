@@ -1,0 +1,154 @@
+{
+ "full_duration": 67.809375,
+ "sentence_sum_raw": 76.352622,
+ "scale": 0.8881080076071258,
+ "sentences": [
+  {
+   "sentence": "A cargo ship sailed the Arctic for thirty-eight years with nobody on board.",
+   "start": 0.0,
+   "end": 3.752,
+   "duration": 3.752,
+   "words": 13
+  },
+  {
+   "sentence": "This was the Baychimo, a Hudson's Bay Company steamer carrying supplies north and furs south along Canada's Arctic coast.",
+   "start": 3.752,
+   "end": 9.608,
+   "duration": 5.857,
+   "words": 19
+  },
+  {
+   "sentence": "In October 1931, loaded with furs near Barrow, Alaska, pack ice trapped her.",
+   "start": 9.608,
+   "end": 14.097,
+   "duration": 4.488,
+   "words": 13
+  },
+  {
+   "sentence": "The crew walked half a mile over the ice to shelter.",
+   "start": 14.097,
+   "end": 16.427,
+   "duration": 2.331,
+   "words": 11
+  },
+  {
+   "sentence": "Two days later, they returned and found she had broken free.",
+   "start": 16.427,
+   "end": 19.231,
+   "duration": 2.804,
+   "words": 11
+  },
+  {
+   "sentence": "Then the ice grabbed her again.",
+   "start": 19.231,
+   "end": 21.036,
+   "duration": 1.804,
+   "words": 6
+  },
+  {
+   "sentence": "An aircraft took twenty-two men away, while fifteen stayed in a wooden hut, watching their ship.",
+   "start": 21.036,
+   "end": 25.024,
+   "duration": 3.988,
+   "words": 16
+  },
+  {
+   "sentence": "On November twenty-fourth, a blizzard buried the world in white.",
+   "start": 25.024,
+   "end": 28.091,
+   "duration": 3.067,
+   "words": 10
+  },
+  {
+   "sentence": "When it cleared, the Baychimo was gone.",
+   "start": 28.091,
+   "end": 30.185,
+   "duration": 2.094,
+   "words": 7
+  },
+  {
+   "sentence": "Luckily, every man was alive.",
+   "start": 30.185,
+   "end": 32.121,
+   "duration": 1.936,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, their captain was wrong: she had not sunk.",
+   "start": 32.121,
+   "end": 34.636,
+   "duration": 2.515,
+   "words": 9
+  },
+  {
+   "sentence": "Days later, she was found forty-five miles south, still packed in ice.",
+   "start": 34.636,
+   "end": 37.808,
+   "duration": 3.173,
+   "words": 12
+  },
+  {
+   "sentence": "The men removed the most valuable furs and finally abandoned her.",
+   "start": 37.808,
+   "end": 40.928,
+   "duration": 3.12,
+   "words": 11
+  },
+  {
+   "sentence": "Why didn't the ice crush her?",
+   "start": 40.928,
+   "end": 42.522,
+   "duration": 1.594,
+   "words": 6
+  },
+  {
+   "sentence": "Her steel hull was strong, and the pack ice became a slow merry-go-round, carrying her with Arctic winds and currents, like a toy boat circling a frozen bathtub.",
+   "start": 42.522,
+   "end": 49.931,
+   "duration": 7.409,
+   "words": 28
+  },
+  {
+   "sentence": "For decades, hunters, prospectors and sailors kept finding her.",
+   "start": 49.931,
+   "end": 52.972,
+   "duration": 3.041,
+   "words": 9
+  },
+  {
+   "sentence": "Some even climbed aboard, but storms or closing ice always drove them away.",
+   "start": 52.972,
+   "end": 56.54,
+   "duration": 3.567,
+   "words": 13
+  },
+  {
+   "sentence": "In 1969, Inuit travellers saw her frozen between Point Barrow and Icy Cape.",
+   "start": 56.54,
+   "end": 60.949,
+   "duration": 4.409,
+   "words": 13
+  },
+  {
+   "sentence": "Nobody has found her since.",
+   "start": 60.949,
+   "end": 62.543,
+   "duration": 1.594,
+   "words": 5
+  },
+  {
+   "sentence": "The Baychimo needed no captain, no crew and no engine.",
+   "start": 62.543,
+   "end": 65.716,
+   "duration": 3.173,
+   "words": 10
+  },
+  {
+   "sentence": "The Arctic simply refused to give her back.",
+   "start": 65.716,
+   "end": 67.809,
+   "duration": 2.094,
+   "words": 8
+  }
+ ]
+}
